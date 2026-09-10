@@ -7,7 +7,7 @@
 ::: {.column width="80%"}
 
 <strong><a href=" " target="_blank">24. Three-dimensional simulations of variable-viscosity gravity currents</a></strong>   
-**Pedro H. A. Anjos**, Eckart Meiburg, and Rafael M. Oliveira    
+**Pedro H. A. Anjos**, Alexandre D. Leonelli, Eckart Meiburg, and Rafael M. Oliveira    
 Submitted
 
 :::
@@ -38,13 +38,17 @@ Submitted
 
 :::
 
+## Published
+
+### 2026
+
 ::: {.columns}
 
 ::: {.column width="80%"}
 
-<strong><a href=" " target="_blank">22. Optimizing injection protocols in Hele-Shaw displacements: a trade-off between swept area and injection time</a></strong>   
+<strong><a href="https://journals.aps.org/pre/abstract/10.1103/bkyp-4c4w" target="_blank">22. Optimizing injection protocols in Hele-Shaw displacements: A trade-off between swept area and injection time</a></strong>   
 Anna L. M. B. Mattos, Rafael M. Oliveira, **Pedro H. A. Anjos**, and Eduardo O. Dias    
-Submitted
+Phys. Rev. E 114, 035105 (2026)
 
 :::
 
@@ -55,12 +59,6 @@ Submitted
 :::
 
 :::
-
-## Published
-
-### 2026
-
-
 
 ### 2025
 
