@@ -1,0 +1,64 @@
+---
+title: "Teaching"
+description: "Undergraduate teaching in physics and calculus in Brazil and the United States, and co-advising master's and doctoral students."
+body-classes: "portfolio-page teaching-page"
+---
+
+```{=html}
+<div class="site-shell">
+  <header class="page-heading page-heading--narrow">
+    <p class="eyebrow">Teaching &amp; mentoring</p>
+    <h1>Physical intuition.<br><em>Clear reasoning.</em></h1>
+    <p class="page-lead">My teaching connects physical ideas with mathematical reasoning. I have taught undergraduate physics and calculus in Brazil and the United States, and co-advised master's and doctoral students.</p>
+  </header>
+  <section class="teaching-experience" aria-labelledby="experience-title">
+    <p class="eyebrow">Teaching experience</p>
+    <h2 id="experience-title">Physics and mathematics<br>in the classroom.</h2>
+    <div class="teaching-institutions">
+      <article class="teaching-institution" aria-labelledby="physics-teaching-title">
+        <h3 id="physics-teaching-title">Federal University of Pernambuco, Brazil</h3>
+        <p class="teaching-role">Temporary Lecturer · Department of Physics</p>
+        <p class="teaching-period">Selected courses taught in 2015-2016 and 2023-2025</p>
+        <ul class="teaching-course-list">
+          <li>Mechanics</li>
+          <li>Gravitation, Fluids, Waves, and Thermodynamics</li>
+          <li>Electricity and Magnetism</li>
+          <li>Experimental Physics Laboratories</li>
+          <li>Instrumentation</li>
+        </ul>
+      </article>
+      <article class="teaching-institution" aria-labelledby="calculus-teaching-title">
+        <h3 id="calculus-teaching-title">Illinois Institute of Technology, USA</h3>
+        <p class="teaching-role">Instructor · Department of Applied Mathematics</p>
+        <p class="teaching-period">In-person and online teaching, 2019–2022</p>
+        <ul class="teaching-course-list">
+          <li>Calculus I</li>
+          <li>Calculus II</li>
+        </ul>
+        <div class="teaching-evaluation">
+          <p>Average instructor rating</p>
+          <p class="evaluation-score">4.73 <span>/ 5</span></p>
+          <p>Across seven Calculus I and II course offerings, 2019–2022.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="editorial-section" aria-labelledby="teaching-approach-title">
+    <p class="eyebrow">Teaching approach</p>
+    <div>
+      <h2 id="teaching-approach-title">Building understanding<br>through active learning.</h2>
+      <p>I emphasize physical intuition, clear mathematical reasoning, and active participation. Worked examples and collaborative problem-solving help students connect abstract concepts with physical behavior.</p>
+      <p>In laboratory courses, I use experimental activities to encourage students to test ideas, interpret measurements, and explain results. Across courses, I aim to create an inclusive environment in which students can ask questions and develop confidence in their reasoning.</p>
+    </div>
+  </section>
+  <section class="editorial-section" aria-labelledby="mentoring-title">
+    <p class="eyebrow">Research mentoring</p>
+    <div>
+      <h2 id="mentoring-title">Co-advising master's<br>and doctoral students.</h2>
+      <p>I have co-advised master's and doctoral students, supporting the development of research projects and the interpretation and communication of results.</p>
+      <p>My mentoring encourages students to formulate clear physical questions, examine the assumptions behind their models, and connect numerical results with the mechanisms they describe.</p>
+    </div>
+  </section>
+  <div class="simple-invitation"><p>For my full teaching record and academic CV, please get in touch.</p><a class="text-link" href="contact.html">Contact me <span aria-hidden="true">↗</span></a></div>
+</div>
+```

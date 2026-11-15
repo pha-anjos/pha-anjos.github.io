@@ -1,0 +1,23 @@
+---
+title: "Contact"
+description: "Contact Pedro H. A. Anjos about fluid dynamics, soft matter, research collaborations, and academic opportunities."
+body-classes: "portfolio-page contact-page"
+---
+
+```{=html}
+<div class="site-shell">
+  <header class="page-heading page-heading--narrow">
+    <p class="eyebrow">Contact</p>
+    <h1>Let's start<br><em>a conversation.</em></h1>
+    <p class="page-lead">I welcome conversations about research collaborations and academic opportunities in fluid mechanics, soft matter physics, and scientific computing.</p>
+  </header>
+  <section class="contact-layout" aria-label="Contact details and academic profiles">
+    <div class="contact-email"><p class="eyebrow">Email</p><a href="mailto:pamorimanjos@esp.puc-rio.br">pamorimanjos@<br>esp.puc-rio.br <span aria-hidden="true">↗</span></a><p>Pedro H. A. Anjos<br>Computational physics &amp; fluid dynamics</p></div>
+    <nav class="profile-list" aria-label="Professional profiles">
+      <a href="https://scholar.google.com/citations?user=M7D0WLoAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><span><strong>Google Scholar</strong><small>Publications &amp; citations</small></span><span aria-hidden="true">↗</span></a>
+      <a href="https://orcid.org/0000-0002-3007-0531" target="_blank" rel="noopener noreferrer"><span><strong>ORCID</strong><small>Researcher profile</small></span><span aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/pedro-anjos-4784a11b1/" target="_blank" rel="noopener noreferrer"><span><strong>LinkedIn</strong><small>Professional background</small></span><span aria-hidden="true">↗</span></a>
+    </nav>
+  </section>
+</div>
+```

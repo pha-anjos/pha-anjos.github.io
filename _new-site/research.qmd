@@ -1,0 +1,88 @@
+---
+title: "Research"
+description: "Environmental and geophysical flows, fluid displacement and transport, and soft matter. A visual overview of Pedro Anjos's research."
+body-classes: "portfolio-page research-page"
+---
+
+```{=html}
+<div class="site-shell">
+  <header class="page-heading">
+    <p class="eyebrow">Research</p>
+    <h1>Fluid motion,<br><em>seen in depth.</em></h1>
+    <p class="page-lead">I develop and adapt computational models to explore fluid motion across environmental flows, porous and confined geometries, and soft matter systems.</p>
+  </header>
+  <nav class="area-navigation" aria-label="Research areas">
+    <a href="#environmental"><span>01</span> Environmental flows <span aria-hidden="true">↓</span></a>
+    <a href="#displacement"><span>02</span> Displacement &amp; transport <span aria-hidden="true">↓</span></a>
+    <a href="#soft-matter"><span>03</span> Soft matter &amp; interfaces <span aria-hidden="true">↓</span></a>
+  </nav>
+
+  <section class="research-section" id="environmental" aria-labelledby="environmental-title">
+    <div class="research-section-heading">
+      <div><p class="area-index">01 <span>Research area</span></p><h2 id="environmental-title">Environmental &amp;<br>Geophysical Flows</h2></div>
+      <p>I investigate gravity currents and the influence of viscosity contrasts on their propagation, mixing, and flow structure. Simulations with and without obstacles allow me to explore how geometry and fluid properties shape these density-driven flows.</p>
+    </div>
+    <div class="simulation-pair">
+      <figure class="simulation">
+        <div class="media-placeholder media-placeholder--sage" role="img" aria-label="Placeholder for a gravity current without obstacles">
+          <div class="placeholder-top"><span>Video / image placeholder</span><span>01A</span></div>
+          <div class="placeholder-center"><span class="placeholder-cross" aria-hidden="true">+</span><span>Gravity<br><em>currents</em></span></div>
+          <div class="placeholder-bottom"><span>Simulation without obstacles</span></div>
+        </div>
+        <figcaption><h3>Gravity currents</h3><p>Three-dimensional flow structure, front evolution, and the influence of viscosity contrasts.</p></figcaption>
+      </figure>
+      <figure class="simulation">
+        <div class="media-placeholder media-placeholder--deep" role="img" aria-label="Placeholder for a gravity current interacting with obstacles">
+          <div class="placeholder-top"><span>Video / image placeholder</span><span>01B</span></div>
+          <div class="placeholder-center"><span class="placeholder-cross" aria-hidden="true">+</span><span>Flow meets<br><em>geometry</em></span></div>
+          <div class="placeholder-bottom"><span>Simulation with obstacles</span></div>
+        </div>
+        <figcaption><h3>Currents interacting with obstacles</h3><p>Visualizing how obstacles redirect a current and modify the surrounding flow structures.</p></figcaption>
+      </figure>
+    </div>
+    <a class="text-link" href="publications.html">Related publications <span aria-hidden="true">↗</span></a>
+  </section>
+
+  <section class="research-section" id="displacement" aria-labelledby="displacement-title">
+    <div class="research-section-heading">
+      <div><p class="area-index">02 <span>Research area</span></p><h2 id="displacement-title">Fluid Displacement<br>&amp; Transport</h2></div>
+      <p>My research examines fluid displacement and transport through porous and confined geometries. Three-dimensional simulations help reveal how viscosity variations, instability, and geometric confinement affect the structure and evolution of these flows.</p>
+    </div>
+    <div class="simulation-pair">
+      <figure class="simulation">
+        <div class="media-placeholder media-placeholder--blue" role="img" aria-label="Placeholder for three-dimensional miscible viscous fingering">
+          <div class="placeholder-top"><span>Video / image placeholder</span><span>02A</span></div>
+          <div class="placeholder-center"><span class="placeholder-cross" aria-hidden="true">+</span><span>Viscous fingering<br><em>in 3D</em></span></div>
+          <div class="placeholder-bottom"><span>Miscible displacement in a Hele–Shaw cell</span></div>
+        </div>
+        <figcaption><h3>Three-dimensional viscous fingering</h3><p>Exploring how variable viscosity and inertia influence finger morphology and internal flow structures.</p></figcaption>
+      </figure>
+      <figure class="simulation">
+        <div class="media-placeholder media-placeholder--slate" role="img" aria-label="Placeholder for a three-dimensional simulation of flow through porous media">
+          <div class="placeholder-top"><span>Video / image placeholder</span><span>02B</span></div>
+          <div class="placeholder-center"><span class="placeholder-cross" aria-hidden="true">+</span><span>Inside<br><em>porous media</em></span></div>
+          <div class="placeholder-bottom"><span>Three-dimensional flow through porous media</span></div>
+        </div>
+        <figcaption><h3>Three-dimensional porous media flows</h3><p>Resolving flow through a porous geometry to examine how its structure influences fluid motion and transport.</p></figcaption>
+      </figure>
+    </div>
+    <a class="text-link" href="publications.html">Related publications <span aria-hidden="true">↗</span></a>
+  </section>
+
+  <section class="research-section research-section--last" id="soft-matter" aria-labelledby="soft-matter-title">
+    <div class="research-section-heading">
+      <div><p class="area-index">03 <span>Research area</span></p><h2 id="soft-matter-title">Soft Matter &amp;<br>Interfacial Dynamics</h2></div>
+      <p>I study the deformation and stability of fluid interfaces in confined systems. Wetting, elastic interfaces, and electric or magnetic forcing provide ways to investigate and control pattern formation, connecting interfacial fluid mechanics with soft matter physics.</p>
+    </div>
+    <figure class="simulation simulation--wide">
+      <div class="media-placeholder media-placeholder--sand" role="img" aria-label="Placeholder for simulations of evolving interfaces in Hele-Shaw cells">
+        <div class="placeholder-top"><span>Video / image placeholder</span><span>03</span></div>
+        <div class="placeholder-center"><span class="placeholder-cross" aria-hidden="true">+</span><span>Interfaces<br><em>in motion</em></span></div>
+        <div class="placeholder-bottom"><span>Hele–Shaw cells · Ferrofluids · Wetting · Elastic interfaces</span></div>
+      </div>
+      <figcaption><h3>Interfacial patterns in Hele–Shaw cells</h3><p>Numerical simulations and stability analysis of evolving fluid interfaces, including the effects of confinement, wetting, elasticity, and applied fields.</p></figcaption>
+    </figure>
+    <a class="text-link" href="publications.html">Related publications <span aria-hidden="true">↗</span></a>
+  </section>
+</div>
+```

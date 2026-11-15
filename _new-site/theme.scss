@@ -1,0 +1,21 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+$font-family-monospace: "Cascadia Code", Consolas, monospace;
+$body-bg: #f7f8f4;
+$body-color: #202f34;
+$primary: #176d60;
+$link-color: #176d60;
+$navbar-bg: #f7f8f4;
+$navbar-fg: #202f34;
+$navbar-hl: #176d60;
+$headings-color: #162e32;
+$headings-font-weight: 500;
+$border-color: #d9e0d9;
+$font-size-base: 1rem;
+$line-height-base: 1.65;
+
+/*-- scss:rules --*/
+::selection {
+  color: #ffffff;
+  background: #176d60;
+}

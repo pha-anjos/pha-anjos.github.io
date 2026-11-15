@@ -30,12 +30,13 @@ jobs:
         uses: quarto-dev/quarto-actions/setup@v2
 
       - name: Render site
+        working-directory: _new-site
         run: quarto render
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: _new-site/_site
 
   deploy:
     environment:

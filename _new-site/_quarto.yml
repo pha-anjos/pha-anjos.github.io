@@ -1,0 +1,58 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "media/**"
+    - images/gravity-current-obstacles-poster.png
+    - images/interface-evolution.png
+    - simulation-video.js
+  render:
+    - index.qmd
+    - research.qmd
+    - publications.qmd
+    - teaching.qmd
+    - cv.qmd
+    - contact.qmd
+
+lang: en
+
+website:
+  title: "Pedro H. A. Anjos"
+  site-url: "https://pha-anjos.github.io/"
+  repo-url: "https://github.com/pha-anjos/pha-anjos.github.io"
+  description: "Computational fluid dynamics, three-dimensional simulations, porous media, and soft matter. Research by Pedro H. A. Anjos."
+  search: false
+  navbar:
+    background: light
+    pinned: true
+    collapse-below: lg
+    right:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: About & CV
+      - href: contact.qmd
+        text: Contact
+
+format:
+  html:
+    theme:
+      - cosmo
+      - theme.scss
+    css: styles.css
+    toc: false
+    anchor-sections: false
+    link-external-newwindow: true
+    link-external-icon: false
+    include-before-body: _includes/skip-link.html
+    include-after-body: _includes/footer.html
+    grid:
+      body-width: 1400px
+      margin-width: 0px
+      gutter-width: 1.5rem

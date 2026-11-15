@@ -1,0 +1,45 @@
+---
+title: "About & CV"
+description: "Pedro H. A. Anjos is a computational physicist working on fluid dynamics, transport, and soft matter."
+body-classes: "portfolio-page about-page"
+---
+
+```{=html}
+<div class="site-shell">
+  <header class="page-heading">
+    <p class="eyebrow">About &amp; curriculum vitae</p>
+    <h1>A physicist's perspective<br><em>on fluid dynamics.</em></h1>
+    <p class="page-lead">I am Pedro H. A. Anjos, a computational physicist working at the intersection of fluid mechanics, applied mathematics, and soft matter.</p>
+  </header>
+  <section class="about-layout" aria-labelledby="about-title">
+    <div class="about-copy">
+      <h2 id="about-title">Understanding flows<br>through computation.</h2>
+      <p>My research combines numerical simulations and mathematical modeling to investigate fluid displacement, gravity currents, flow through porous media, and the dynamics of fluid interfaces.</p>
+      <p>Three-dimensional simulations are a central part of my current work. They help reveal structures and mechanisms that emerge through the interaction of fluid properties, instability, and geometry.</p>
+      <p>My research experience spans physics at the Federal University of Pernambuco, Brazil; applied mathematics at Illinois Institute of Technology; and mechanical engineering at Pontifical Catholic University of Rio de Janeiro.</p>
+      <a class="text-link" href="research.html">Explore my research <span aria-hidden="true">↗</span></a>
+    </div>
+    <figure class="about-portrait">
+      <img src="images/profile.jpeg" alt="Pedro H. A. Anjos" width="1024" height="1536" decoding="async">
+    </figure>
+  </section>
+  <section class="editorial-section" aria-labelledby="about-teaching-title">
+    <p class="eyebrow">Teaching &amp; mentoring</p>
+    <div>
+      <h2 id="about-teaching-title">Physics and mathematics<br>in the classroom.</h2>
+      <p>I have taught undergraduate physics at the Federal University of Pernambuco, Brazil, and calculus at Illinois Institute of Technology, USA. My teaching experience includes mechanics, gravitation, fluids, waves, thermodynamics, electromagnetism, experimental physics, and introductory mathematics. I have also co-advised master's and doctoral students.</p>
+      <a class="text-link" href="teaching.html">Teaching &amp; mentoring <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section class="editorial-section" aria-labelledby="background-title">
+    <p class="eyebrow">Academic background</p>
+    <div>
+      <h2 id="background-title">A foundation in physics.</h2>
+      <div class="education-entry"><span class="entry-year">2019</span><div><h3>Ph.D. in Physics</h3><p>Federal University of Pernambuco, Brazil</p></div></div>
+      <div class="education-entry"><span class="entry-year">2015</span><div><h3>M.S. in Physics</h3><p>Federal University of Pernambuco, Brazil</p></div></div>
+      <div class="education-entry"><span class="entry-year">2012</span><div><h3>B.S. in Physics, with Honors</h3><p>Federal University of Pernambuco, Brazil</p></div></div>
+      <div class="cv-note"><h3>Curriculum vitae</h3><p>For my full academic CV, research background, and teaching experience, please contact me.</p><a class="text-link" href="mailto:pamorimanjos@esp.puc-rio.br?subject=Academic%20CV%20request">Request my CV <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </section>
+</div>
+```
