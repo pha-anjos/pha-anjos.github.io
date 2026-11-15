@@ -25,14 +25,38 @@ function serve(request, response) {
   if (!target.startsWith(root + path.sep)) { response.writeHead(403).end('Forbidden'); return; }
   fs.stat(target, (error, stat) => {
     if (error || !stat.isFile()) { response.writeHead(404).end('Not found'); return; }
-    response.writeHead(200, {
+    const headers = {
       'Content-Type': mimeTypes[path.extname(target).toLowerCase()] || 'application/octet-stream',
       'Content-Length': stat.size,
+      'Accept-Ranges': 'bytes',
       'Cache-Control': 'no-store',
       'X-Content-Type-Options': 'nosniff'
-    });
+    };
+    let start = 0;
+    let end = stat.size - 1;
+    let status = 200;
+    if (request.headers.range) {
+      const match = /^bytes=(\d*)-(\d*)$/.exec(request.headers.range);
+      let valid = Boolean(match && (match[1] || match[2]));
+      if (valid && match[1]) {
+        start = Number(match[1]);
+        end = match[2] ? Math.min(Number(match[2]), end) : end;
+      } else if (valid) {
+        const suffix = Number(match[2]);
+        valid = Number.isSafeInteger(suffix) && suffix > 0;
+        start = Math.max(0, stat.size - suffix);
+      }
+      if (!valid || !Number.isSafeInteger(start) || !Number.isSafeInteger(end) || start > end || start >= stat.size) {
+        response.writeHead(416, { ...headers, 'Content-Range': `bytes */${stat.size}`, 'Content-Length': 0 }).end();
+        return;
+      }
+      status = 206;
+      headers['Content-Length'] = end - start + 1;
+      headers['Content-Range'] = `bytes ${start}-${end}/${stat.size}`;
+    }
+    response.writeHead(status, headers);
     if (request.method === 'HEAD') response.end();
-    else fs.createReadStream(target).on('error', () => response.destroy()).pipe(response);
+    else fs.createReadStream(target, status === 206 ? { start, end } : undefined).on('error', () => response.destroy()).pipe(response);
   });
 }
 

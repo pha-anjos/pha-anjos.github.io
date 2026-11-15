@@ -28,6 +28,12 @@ The public site address is `https://pha-anjos.github.io/`, with repository `pha-
 
 ## Content and visual identity
 
+The Research page's Currents interacting with obstacles panel uses `media/gravity-current-obstacles-r025.mp4`, an unchanged copy of the selected M0 simulation with spherical obstacles of radius 0.25. The video retains its full 1770 x 1770 frame and normal playback speed; the existing caption is preserved. This is a separate file from the Home's radius-0.5 example.
+
+The Research page's Gravity currents comparison uses `media/gravity-current-m0.mp4` and `media/gravity-current-m3.mp4`, unchanged copies of the M0 and M3 `no_spheres_3D/output.mp4` cases selected by Pedro. Both are 1888 x 1770 pixels and 8.125 seconds long. `video-comparison.js` supplies a shared play/pause button, restart button, and timeline at normal speed. Individual native controls remain available when JavaScript is unavailable. The original Gravity currents caption is retained, with lower/higher viscosity contrast labels above the videos.
+
+The Research page's Fluid Displacement & Transport section pairs `images/porous-media-3d.png` (1920 x 936) with `media/porous-media-flow.mp4` (1120 x 1406). These are unchanged copies of the supplied `RT_porous/Packing_Pedro/porous_media.png` and `RT_porous/Re3000_Pe10000_sig.001_res200/output.mp4`. CSS enlarges the image within its panel, clipping outer white margins while keeping the plot, labels, and native proportions visible. The full video frame uses normal playback speed with native controls. On small screens the pair stacks vertically.
+
 - `index.qmd`: introduction and the three research areas.
 - `research.qmd`: short area descriptions and labeled media placeholders.
 - `publications.qmd`: an unchanged copy of the original publication list and column layout.

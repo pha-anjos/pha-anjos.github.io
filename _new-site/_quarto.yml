@@ -5,7 +5,9 @@ project:
     - "media/**"
     - images/gravity-current-obstacles-poster.png
     - images/interface-evolution.png
+    - images/porous-media-3d.png
     - simulation-video.js
+    - video-comparison.js
   render:
     - index.qmd
     - research.qmd

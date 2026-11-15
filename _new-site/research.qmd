@@ -1,6 +1,6 @@
 ---
 title: "Research"
-description: "Environmental and geophysical flows, fluid displacement and transport, and soft matter. A visual overview of Pedro Anjos's research."
+description: "A gallery in progress featuring images and videos from selected research projects by Pedro H. A. Anjos."
 body-classes: "portfolio-page research-page"
 ---
 
@@ -9,7 +9,7 @@ body-classes: "portfolio-page research-page"
   <header class="page-heading">
     <p class="eyebrow">Research</p>
     <h1>Fluid motion,<br><em>seen in depth.</em></h1>
-    <p class="page-lead">I develop and adapt computational models to explore fluid motion across environmental flows, porous and confined geometries, and soft matter systems.</p>
+    <p class="page-lead">This gallery is a work in progress, featuring images and videos from selected projects I have worked on. It illustrates only part of my research.</p>
   </header>
   <nav class="area-navigation" aria-label="Research areas">
     <a href="#environmental"><span>01</span> Environmental flows <span aria-hidden="true">↓</span></a>
@@ -23,20 +23,37 @@ body-classes: "portfolio-page research-page"
       <p>I investigate gravity currents and the influence of viscosity contrasts on their propagation, mixing, and flow structure. Simulations with and without obstacles allow me to explore how geometry and fluid properties shape these density-driven flows.</p>
     </div>
     <div class="simulation-pair">
-      <figure class="simulation">
-        <div class="media-placeholder media-placeholder--sage" role="img" aria-label="Placeholder for a gravity current without obstacles">
-          <div class="placeholder-top"><span>Video / image placeholder</span><span>01A</span></div>
-          <div class="placeholder-center"><span class="placeholder-cross" aria-hidden="true">+</span><span>Gravity<br><em>currents</em></span></div>
-          <div class="placeholder-bottom"><span>Simulation without obstacles</span></div>
+      <figure class="simulation simulation--comparison" id="gravity-currents-comparison" data-video-comparison>
+        <div class="video-comparison-grid">
+          <div class="comparison-case">
+            <p class="comparison-label"><strong>M = 0</strong><span>Lower viscosity contrast</span></p>
+            <video id="gravity-current-m0" width="1888" height="1770" controls muted playsinline preload="auto" aria-label="Three-dimensional gravity current without obstacles at M equals zero">
+              <source src="media/gravity-current-m0.mp4" type="video/mp4">
+              <p>Your browser does not support embedded video. <a href="media/gravity-current-m0.mp4">Open the M = 0 simulation</a>.</p>
+            </video>
+          </div>
+          <div class="comparison-case">
+            <p class="comparison-label"><strong>M = 3</strong><span>Higher viscosity contrast</span></p>
+            <video id="gravity-current-m3" width="1888" height="1770" controls muted playsinline preload="auto" aria-label="Three-dimensional gravity current without obstacles at M equals three">
+              <source src="media/gravity-current-m3.mp4" type="video/mp4">
+              <p>Your browser does not support embedded video. <a href="media/gravity-current-m3.mp4">Open the M = 3 simulation</a>.</p>
+            </video>
+          </div>
+        </div>
+        <div class="comparison-controls" hidden>
+          <button type="button" class="comparison-play" data-comparison-play aria-pressed="false">Play both</button>
+          <button type="button" class="comparison-restart" data-comparison-restart>Restart both</button>
+          <input class="comparison-progress" data-comparison-progress type="range" min="0" max="1" step="0.01" value="0" aria-label="Playback position for both gravity-current simulations">
+          <output class="comparison-time" data-comparison-time>0.0 / 0.0 s</output>
+          <span class="comparison-status" role="status" aria-live="polite"></span>
         </div>
         <figcaption><h3>Gravity currents</h3><p>Three-dimensional flow structure, front evolution, and the influence of viscosity contrasts.</p></figcaption>
       </figure>
       <figure class="simulation">
-        <div class="media-placeholder media-placeholder--deep" role="img" aria-label="Placeholder for a gravity current interacting with obstacles">
-          <div class="placeholder-top"><span>Video / image placeholder</span><span>01B</span></div>
-          <div class="placeholder-center"><span class="placeholder-cross" aria-hidden="true">+</span><span>Flow meets<br><em>geometry</em></span></div>
-          <div class="placeholder-bottom"><span>Simulation with obstacles</span></div>
-        </div>
+        <video class="area-video" id="obstacles-research-simulation" width="1770" height="1770" controls muted loop playsinline preload="metadata" aria-label="Three-dimensional gravity current interacting with fixed spherical obstacles">
+          <source src="media/gravity-current-obstacles-r025.mp4" type="video/mp4">
+          <p>Your browser does not support embedded video. <a href="media/gravity-current-obstacles-r025.mp4">Open the simulation video</a>.</p>
+        </video>
         <figcaption><h3>Currents interacting with obstacles</h3><p>Visualizing how obstacles redirect a current and modify the surrounding flow structures.</p></figcaption>
       </figure>
     </div>
@@ -48,22 +65,21 @@ body-classes: "portfolio-page research-page"
       <div><p class="area-index">02 <span>Research area</span></p><h2 id="displacement-title">Fluid Displacement<br>&amp; Transport</h2></div>
       <p>My research examines fluid displacement and transport through porous and confined geometries. Three-dimensional simulations help reveal how viscosity variations, instability, and geometric confinement affect the structure and evolution of these flows.</p>
     </div>
-    <div class="simulation-pair">
+    <div class="simulation-pair porous-media-pair">
       <figure class="simulation">
-        <div class="media-placeholder media-placeholder--blue" role="img" aria-label="Placeholder for three-dimensional miscible viscous fingering">
-          <div class="placeholder-top"><span>Video / image placeholder</span><span>02A</span></div>
-          <div class="placeholder-center"><span class="placeholder-cross" aria-hidden="true">+</span><span>Viscous fingering<br><em>in 3D</em></span></div>
-          <div class="placeholder-bottom"><span>Miscible displacement in a Hele–Shaw cell</span></div>
+        <div class="simulation-view simulation-view--porous">
+          <img src="images/porous-media-3d.png" width="1920" height="936" loading="lazy" decoding="async" alt="Three-dimensional porous medium formed by a packing of spheres.">
         </div>
-        <figcaption><h3>Three-dimensional viscous fingering</h3><p>Exploring how variable viscosity and inertia influence finger morphology and internal flow structures.</p></figcaption>
+        <figcaption><p>Three-dimensional porous geometry.</p></figcaption>
       </figure>
       <figure class="simulation">
-        <div class="media-placeholder media-placeholder--slate" role="img" aria-label="Placeholder for a three-dimensional simulation of flow through porous media">
-          <div class="placeholder-top"><span>Video / image placeholder</span><span>02B</span></div>
-          <div class="placeholder-center"><span class="placeholder-cross" aria-hidden="true">+</span><span>Inside<br><em>porous media</em></span></div>
-          <div class="placeholder-bottom"><span>Three-dimensional flow through porous media</span></div>
+        <div class="simulation-view">
+          <video id="porous-media-simulation" width="1120" height="1406" controls muted loop playsinline preload="metadata" aria-label="Cross-sectional view of simulated flow within the porous medium">
+            <source src="media/porous-media-flow.mp4" type="video/mp4">
+            <p>Your browser does not support embedded video. <a href="media/porous-media-flow.mp4">Open the simulation video</a>.</p>
+          </video>
         </div>
-        <figcaption><h3>Three-dimensional porous media flows</h3><p>Resolving flow through a porous geometry to examine how its structure influences fluid motion and transport.</p></figcaption>
+        <figcaption><p>Cross-sectional view of the simulated flow in the porous medium.</p></figcaption>
       </figure>
     </div>
     <a class="text-link" href="publications.html">Related publications <span aria-hidden="true">↗</span></a>
@@ -85,4 +101,5 @@ body-classes: "portfolio-page research-page"
     <a class="text-link" href="publications.html">Related publications <span aria-hidden="true">↗</span></a>
   </section>
 </div>
+<script src="video-comparison.js" defer></script>
 ```
