@@ -9,6 +9,13 @@
     const status = group.querySelector('.comparison-status');
     if (videos.length < 2 || !controls || !playButton || !restartButton || !progress || !timeLabel) return;
 
+    const configuredRate = Number(group.dataset.playbackRate || 1);
+    const playbackRate = Number.isFinite(configuredRate) && configuredRate > 0 ? configuredRate : 1;
+    const applyPlaybackRate = video => {
+      video.defaultPlaybackRate = playbackRate;
+      video.playbackRate = playbackRate;
+    };
+
     let playing = false;
     let frame = 0;
     let requestVersion = 0;
@@ -75,6 +82,7 @@
       playing = true;
       status.textContent = '';
       update();
+      videos.forEach(applyPlaybackRate);
       const results = await Promise.allSettled(videos.map(video => video.play()));
       if (version !== requestVersion || !playing) return;
       if (results.some(result => result.status === 'rejected')) {
@@ -96,9 +104,130 @@
     });
     progress.addEventListener('input', () => seekTogether(Number(progress.value)));
 
+    const cases = [...group.querySelectorAll('.comparison-case')];
+    const expansionButtons = [...group.querySelectorAll('[data-comparison-fullscreen]')];
+    const exitButton = group.querySelector('[data-comparison-exit-fullscreen]');
+    if (cases.length === videos.length && expansionButtons.length && exitButton) {
+      let expanded = false;
+      let nativeFullscreen = false;
+      let returnFocus = null;
+      let previousOverflow = '';
+      const originalAttributes = new Map(['role', 'aria-modal', 'aria-label'].map(name => [name, group.getAttribute(name)]));
+      const label = group.querySelector('figcaption h3')?.textContent || 'Simulation';
+
+      const updateExpansionButtons = view => {
+        expansionButtons.forEach(button => {
+          const target = button.dataset.comparisonFullscreen;
+          button.hidden = expanded && target === view;
+          button.setAttribute('aria-pressed', String(expanded && target === view));
+          if (target === 'both') button.textContent = expanded ? 'Show both' : 'Full screen: both';
+        });
+        exitButton.hidden = !expanded;
+      };
+
+      const restoreView = () => {
+        if (!expanded) return;
+        expanded = false;
+        nativeFullscreen = false;
+        group.classList.remove('comparison-expanded', 'comparison-single-view');
+        cases.forEach(item => { item.hidden = false; });
+        originalAttributes.forEach((value, name) => {
+          if (value === null) group.removeAttribute(name);
+          else group.setAttribute(name, value);
+        });
+        document.body.style.overflow = previousOverflow;
+        updateExpansionButtons(null);
+        if (returnFocus?.isConnected) returnFocus.focus({ preventScroll: true });
+      };
+
+      const closeExpanded = async () => {
+        if (document.fullscreenElement === group) {
+          try {
+            await document.exitFullscreen();
+          } catch {
+            if (document.fullscreenElement === group) {
+              status.textContent = 'Press Esc to exit full screen.';
+              return;
+            }
+          }
+        }
+        restoreView();
+      };
+
+      const openExpanded = view => {
+        if (view !== 'both' && !cases[Number(view)]) return;
+        if (!expanded) {
+          returnFocus = document.activeElement;
+          previousOverflow = document.body.style.overflow;
+          document.body.style.overflow = 'hidden';
+          group.setAttribute('role', 'dialog');
+          group.setAttribute('aria-modal', 'true');
+          group.setAttribute('aria-label', label + ' video comparison');
+          expanded = true;
+        }
+        group.classList.add('comparison-expanded');
+        group.classList.toggle('comparison-single-view', view !== 'both');
+        cases.forEach((item, index) => { item.hidden = view !== 'both' && String(index) !== view; });
+        updateExpansionButtons(view);
+        exitButton.focus({ preventScroll: true });
+
+        if (document.fullscreenElement !== group && document.fullscreenEnabled !== false && typeof group.requestFullscreen === 'function') {
+          try {
+            Promise.resolve(group.requestFullscreen()).then(() => {
+              nativeFullscreen = document.fullscreenElement === group;
+              if (!expanded && nativeFullscreen) document.exitFullscreen().catch(() => {});
+            }).catch(() => {
+              // Keep the expanded in-page view if native fullscreen is unavailable.
+            });
+          } catch {
+            // The same view remains usable without the native fullscreen API.
+          }
+        }
+      };
+
+      expansionButtons.forEach(button => {
+        button.hidden = false;
+        button.addEventListener('click', () => openExpanded(button.dataset.comparisonFullscreen));
+      });
+      exitButton.addEventListener('click', closeExpanded);
+
+      document.addEventListener('fullscreenchange', () => {
+        if (document.fullscreenElement === group) {
+          nativeFullscreen = true;
+          if (!expanded) document.exitFullscreen().catch(() => {});
+        } else if (nativeFullscreen) {
+          restoreView();
+        }
+      });
+
+      document.addEventListener('keydown', event => {
+        if (!expanded) return;
+        if (event.key === 'Escape') {
+          event.preventDefault();
+          closeExpanded();
+        } else if (event.key === 'Tab') {
+          const items = [...group.querySelectorAll('button:not([disabled]):not([hidden]), input:not([disabled]):not([hidden]), a[href]')].filter(item => item.getClientRects().length);
+          const first = items[0];
+          const last = items[items.length - 1];
+          if (!first) return;
+          if (event.shiftKey && (document.activeElement === first || !group.contains(document.activeElement))) {
+            event.preventDefault();
+            last.focus();
+          } else if (!event.shiftKey && (document.activeElement === last || !group.contains(document.activeElement))) {
+            event.preventDefault();
+            first.focus();
+          }
+        }
+      });
+    }
+
     videos.forEach(video => {
+      applyPlaybackRate(video);
       video.controls = false;
-      video.addEventListener('loadedmetadata', update);
+      video.addEventListener('loadedmetadata', () => {
+        applyPlaybackRate(video);
+        update();
+      });
       video.addEventListener('ended', () => {
         pauseTogether();
         seekTogether(duration());

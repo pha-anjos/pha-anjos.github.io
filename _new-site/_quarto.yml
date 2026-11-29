@@ -6,8 +6,17 @@ project:
     - images/gravity-current-obstacles-poster.png
     - images/interface-evolution.png
     - images/porous-media-3d.png
+    - images/electro-osmotic-interface-control.png
+    - images/ferrofluid-elastic-magnetic-patterns.png
+    - images/coupled-fluid-interfaces.png
+    - images/adhesion-probe-tack.png
+    - images/adhesion-force-control.svg
+    - images/lifting-pattern-poster.png
+    - images/linear-plateau-injection.svg
+    - images/linear-plateau-injection.pdf
     - simulation-video.js
     - video-comparison.js
+    - adhesion-animation.js
   render:
     - index.qmd
     - research.qmd
