@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  post-render:
+    - scripts/version-assets.ts
   resources:
     - "media/**"
     - images/gravity-current-obstacles-poster.png
