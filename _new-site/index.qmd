@@ -10,7 +10,7 @@ body-classes: "portfolio-page home-page"
     <div class="hero-copy">
       <div class="hero-identity">
         <p class="eyebrow"><span class="eyebrow-line"></span> Pedro H. A. Anjos</p>
-        <p class="hero-role">Computational physicist</p>
+        <p class="hero-role">Fluid Mechanics &amp; Soft Matter through Computational Modeling</p>
       </div>
       <h1 id="hero-title">The physics of<br><em>fluid motion.</em></h1>
       <div class="hero-description">

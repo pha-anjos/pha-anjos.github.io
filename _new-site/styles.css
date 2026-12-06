@@ -236,6 +236,63 @@ body:not(.portfolio-page) #quarto-document-content img[src^="images/publications
 .teaching-evaluation p { color: var(--muted); font-size: 12px; line-height: 1.7; }
 .teaching-evaluation .evaluation-score { color: var(--green); font-family: var(--serif); font-size: 38px; line-height: 1.1; margin: 8px 0; }
 .evaluation-score span { color: var(--muted); font-family: var(--sans); font-size: 16px; }
+
+/* Teaching evidence and student voices retain the site's editorial frame. */
+.teaching-page .teaching-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; max-width: 1040px; margin: 32px 0 26px; padding: 26px 0; border-block: 1px solid var(--line); }
+.teaching-page .teaching-metrics > div { min-width: 0; }
+.teaching-page .teaching-metrics dt { color: var(--green); font-family: var(--serif); font-size: clamp(48px, 5vw, 64px); font-weight: 400; line-height: 1; letter-spacing: -2px; }
+.teaching-page .teaching-metrics dd { max-width: 12rem; margin: 12px 0 0; color: var(--muted); font-size: .875rem; line-height: 1.6; }
+.teaching-page .teaching-scope { max-width: 800px; margin-bottom: 20px; color: var(--ink); font-size: 18px; line-height: 1.75; }
+.teaching-page .teaching-voices { border-top: 1px solid var(--line); padding: 55px 0; }
+.teaching-page .teaching-voices h2 { font-size: 40px; letter-spacing: -1.3px; margin: 17px 0 16px; }
+.teaching-page .teaching-section-intro { max-width: 720px; color: #5b6b65; font-size: 1rem; line-height: 1.8; margin-bottom: 30px; }
+.teaching-page .teaching-testimonials-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.teaching-page .teaching-testimonial { min-width: 0; display: flex; flex-direction: column; gap: 28px; padding: 28px 26px; background: #edf1e8; border-top: 2px solid var(--green); }
+.teaching-page .teaching-testimonial blockquote { padding: 0; margin: 0; border: 0; color: var(--ink); font-family: var(--serif); font-size: 1.25rem; line-height: 1.6; }
+.teaching-page .teaching-testimonial figcaption { margin-top: auto; color: var(--muted); font-family: var(--sans); font-size: .875rem; line-height: 1.65; }
+.teaching-page .teaching-testimonial cite { display: block; color: var(--ink); font-style: normal; font-weight: 600; margin-bottom: 5px; }
+.teaching-page .teaching-testimonial figcaption > span { display: block; }
+.teaching-page .teaching-testimonial .teaching-translation { margin-top: 5px; font-style: italic; }
+.teaching-page .teaching-feedback-context { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 20px 36px; margin-top: 26px; }
+.teaching-page .teaching-feedback-context p { flex: 1 1 30rem; max-width: 770px; color: #5b6b65; font-size: .875rem; line-height: 1.8; }
+.teaching-page .teaching-feedback-context .text-link { font-size: .875rem; }
+.teaching-page .teaching-feedback-links { flex: 0 1 22rem; min-width: 0; }
+.teaching-page .teaching-feedback-links .teaching-evidence-request { margin-top: 12px; max-width: none; }
+.teaching-page .teaching-institution .teaching-role, .teaching-page .teaching-institution .teaching-period { font-size: .875rem; }
+.teaching-page .teaching-course-list li, .teaching-page .editorial-section > div > p { font-size: 1rem; }
+.teaching-page .teaching-evaluation p { font-size: .875rem; }
+.teaching-page .teaching-evaluation .evaluation-score { font-size: 38px; }
+.teaching-page .teaching-method-list { list-style: none; padding: 0; margin: 0 0 25px; }
+.teaching-page .teaching-method-list li { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 24px; padding: 20px 0; border-top: 1px solid var(--line); }
+.teaching-page .teaching-method-list h3 { font-family: var(--sans); font-size: 1rem; font-weight: 600; letter-spacing: -.2px; line-height: 1.6; }
+.teaching-page .teaching-method-list p { color: #5b6b65; font-size: 1rem; line-height: 1.8; }
+.teaching-page .editorial-section .teaching-mentoring-summary { margin: 26px 0 22px; padding: 20px 0; border-block: 1px solid var(--line); color: var(--green); font-size: 1.5rem; line-height: 1.5; }
+.teaching-page .teaching-mentoring-summary strong { font-weight: 500; }
+.teaching-page .teaching-mentoring-summary-label { display: block; margin-top: 5px; color: var(--muted); font-size: .875rem; }
+.teaching-page .teaching-mentee-list { list-style: none; padding: 0; margin: 30px 0 0; }
+.teaching-page .teaching-mentee-list li { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr); gap: 24px; padding: 24px 0; border-top: 1px solid var(--line); }
+.teaching-page .teaching-mentee-list li:last-child { border-bottom: 1px solid var(--line); }
+.teaching-page .teaching-mentee-list h3 { font-family: var(--sans); font-size: 1rem; font-weight: 600; letter-spacing: -.2px; line-height: 1.6; }
+.teaching-page .teaching-mentee-list p { color: #5b6b65; font-size: 1rem; line-height: 1.8; }
+.teaching-page .teaching-mentee-list .teaching-mentee-degree { margin-top: 6px; color: var(--muted); font-size: .875rem; }
+.teaching-page .simple-invitation p { font-size: 1rem; }
+@media (max-width: 1000px) and (min-width: 801px) {
+  .teaching-page .teaching-testimonials-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .teaching-page .teaching-testimonial--collective { grid-column: 1 / -1; }
+}
+@media (max-width: 800px) {
+  .teaching-page .teaching-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 24px; margin: 26px 0 22px; padding: 22px 0; }
+  .teaching-page .teaching-metrics dd { margin-top: 9px; }
+  .teaching-page .teaching-scope { font-size: 16px; }
+  .teaching-page .teaching-voices { padding: 35px 0; }
+  .teaching-page .teaching-voices h2 { font-size: 34px; }
+  .teaching-page .teaching-testimonials-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .teaching-page .teaching-testimonial { padding: 24px; gap: 24px; }
+  .teaching-page .teaching-feedback-context { gap: 20px; }
+  .teaching-page .teaching-method-list li { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .teaching-page .teaching-mentee-list li { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}
+
 .about-layout { display: grid; grid-template-columns: 1.25fr .8fr; gap: 130px; align-items: center; padding: 20px 0 70px; }
 .about-portrait { width: 100%; max-width: 320px; justify-self: end; }
 .about-portrait img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }

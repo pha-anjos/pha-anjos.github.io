@@ -1,6 +1,6 @@
 ---
 title: "Teaching"
-description: "Undergraduate teaching in physics and calculus in Brazil and the United States, and co-advising master's and doctoral students."
+description: "Physics and mathematics teaching for diverse STEM classrooms, supported by student feedback, active learning, and graduate mentoring."
 body-classes: "portfolio-page teaching-page"
 ---
 
@@ -9,8 +9,54 @@ body-classes: "portfolio-page teaching-page"
   <header class="page-heading page-heading--narrow">
     <p class="eyebrow">Teaching &amp; mentoring</p>
     <h1>Physical intuition.<br><em>Clear reasoning.</em></h1>
-    <p class="page-lead">My teaching connects physical ideas with mathematical reasoning. I have taught undergraduate physics and calculus in Brazil and the United States, and co-advised master's and doctoral students.</p>
+    <dl class="teaching-metrics" aria-label="Teaching and mentoring at a glance">
+      <div><dt>10+</dt><dd>Years of teaching &amp; mentoring</dd></div>
+      <div><dt>2</dt><dd>Countries</dd></div>
+      <div><dt>3</dt><dd>Higher education institutions</dd></div>
+      <div><dt>3</dt><dd>Academic departments</dd></div>
+    </dl>
+    <p class="teaching-scope">Over a decade of teaching and mentoring across physics, mathematics, and mechanical engineering, connecting physical intuition, mathematical reasoning, and computational approaches.</p>
+    <p class="page-lead">I teach physics and mathematics to students across engineering, computer science, and the natural sciences. My classes combine clear explanations, individual practice, and collaborative problem-solving to help students build understanding and confidence in their own reasoning.</p>
   </header>
+  <section class="teaching-voices" aria-labelledby="student-voices-title">
+    <p class="eyebrow">Student perspectives</p>
+    <h2 id="student-voices-title">Learning, in students&rsquo; words.</h2>
+    <p class="teaching-section-intro">Selected comments from end-of-semester evaluations and a collective student statement.</p>
+    <div class="teaching-testimonials-grid">
+      <figure class="teaching-testimonial">
+        <blockquote><p>&ldquo;I&rsquo;ve never felt confident in math but with Professor Anjos, I&rsquo;ve never felt better about taking a math course.&rdquo;</p></blockquote>
+        <figcaption>
+          <cite>Calculus II student</cite>
+          <span>Illinois Institute of Technology, USA</span>
+          <span>Spring 2022 &middot; End-of-semester evaluation</span>
+        </figcaption>
+      </figure>
+      <figure class="teaching-testimonial">
+        <blockquote><p>&ldquo;I like the teaching method: you first explain the concepts, then let us solve the problems by ourselves, and finally explain them to us.&rdquo;</p></blockquote>
+        <figcaption>
+          <cite>Calculus I student</cite>
+          <span>Illinois Institute of Technology, USA</span>
+          <span>Fall 2020 &middot; End-of-semester evaluation</span>
+        </figcaption>
+      </figure>
+      <figure class="teaching-testimonial teaching-testimonial--collective">
+        <blockquote><p>&ldquo;His teaching approach greatly facilitates understanding of the material and encourages active participation from all students.&rdquo;</p></blockquote>
+        <figcaption>
+          <cite>Collective student statement</cite>
+          <span>Federal University of Pernambuco, Brazil</span>
+          <span>Mechanics &middot; 2024</span>
+          <span class="teaching-translation">Translated from Portuguese</span>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="teaching-feedback-context">
+      <p>The 2024 statement was signed by <strong>41 students</strong> from several degree programs, requesting that I teach their next physics course.</p>
+      <div class="teaching-feedback-links">
+        <a class="text-link" href="https://www.ratemyprofessors.com/professor/2651028" target="_blank" rel="noopener">More student feedback on Rate My Professors</a>
+        <p class="teaching-evidence-request">Additional evidence of teaching excellence, including institutional evaluations and student testimonials, is available <a href="contact.html">upon request</a>.</p>
+      </div>
+    </div>
+  </section>
   <section class="teaching-experience" aria-labelledby="experience-title">
     <p class="eyebrow">Teaching experience</p>
     <h2 id="experience-title">Physics and mathematics<br>in the classroom.</h2>
@@ -36,9 +82,9 @@ body-classes: "portfolio-page teaching-page"
           <li>Calculus II</li>
         </ul>
         <div class="teaching-evaluation">
-          <p>Average instructor rating</p>
+          <p>Mean instructor rating</p>
           <p class="evaluation-score">4.73 <span>/ 5</span></p>
-          <p>Across seven Calculus I and II course offerings, 2019–2022.</p>
+          <p>Average of instructor evaluation scores across seven Calculus I and II course offerings, 2019&ndash;2022.</p>
         </div>
       </article>
     </div>
@@ -46,17 +92,51 @@ body-classes: "portfolio-page teaching-page"
   <section class="editorial-section" aria-labelledby="teaching-approach-title">
     <p class="eyebrow">Teaching approach</p>
     <div>
-      <h2 id="teaching-approach-title">Building understanding<br>through active learning.</h2>
-      <p>I emphasize physical intuition, clear mathematical reasoning, and active participation. Worked examples and collaborative problem-solving help students connect abstract concepts with physical behavior.</p>
-      <p>In laboratory courses, I use experimental activities to encourage students to test ideas, interpret measurements, and explain results. Across courses, I aim to create an inclusive environment in which students can ask questions and develop confidence in their reasoning.</p>
+      <h2 id="teaching-approach-title">Explain. Explore.<br>Discuss.</h2>
+      <ol class="teaching-method-list">
+        <li><h3>Make the idea clear</h3><p>I introduce concepts through physical intuition, clear mathematical reasoning, and worked examples.</p></li>
+        <li><h3>Give students time to try</h3><p>Students attempt related problems individually, giving them space to develop their own reasoning and identify questions.</p></li>
+        <li><h3>Build the solution together</h3><p>We discuss solutions as a class and in small groups. Students&rsquo; questions help me identify misconceptions and adjust the pace.</p></li>
+      </ol>
+      <p>Detailed lecture notes, practice problems, quizzes, and feedback support learning during and beyond class. I encourage questions and aim to create a welcoming environment for students with different levels of preparation.</p>
+      <p>In physics courses, demonstrations and simulations make abstract ideas tangible, including pendulum motion and conservation of angular momentum. Laboratory activities give students opportunities to test ideas, interpret measurements, and explain results.</p>
     </div>
   </section>
   <section class="editorial-section" aria-labelledby="mentoring-title">
-    <p class="eyebrow">Research mentoring</p>
+    <p class="eyebrow">Graduate mentoring</p>
     <div>
-      <h2 id="mentoring-title">Co-advising master's<br>and doctoral students.</h2>
-      <p>I have co-advised master's and doctoral students, supporting the development of research projects and the interpretation and communication of results.</p>
-      <p>My mentoring encourages students to formulate clear physical questions, examine the assumptions behind their models, and connect numerical results with the mechanisms they describe.</p>
+      <h2 id="mentoring-title">Supporting students<br>beyond the classroom.</h2>
+      <p class="teaching-mentoring-summary"><strong>2 master&rsquo;s</strong><span aria-hidden="true"> &middot; </span><strong>1 doctorate</strong><span class="teaching-mentoring-summary-label">Completed graduate co-advising</span></p>
+      <p>I have co-advised two master&rsquo;s students and one doctoral student to degree completion in mechanical engineering at the Pontifical Catholic University of Rio de Janeiro (PUC-Rio), Brazil. Collaboration with students is an integral part of my research, including co-authored publications.</p>
+      <p>I encourage students to formulate clear physical questions, examine their modeling assumptions, and connect numerical results with the mechanisms they describe.</p>
+      <ul class="teaching-mentee-list" aria-label="Completed graduate co-advising">
+        <li>
+          <div><h3>Bruno Jorge Macedo dos Santos</h3><p class="teaching-mentee-degree">Ph.D. &middot; 2026</p></div>
+          <p>Three-dimensional simulations of miscible viscous fingering, examining how viscosity&ndash;concentration relations and inertia shape instability growth and flow structure.</p>
+        </li>
+        <li>
+          <div><h3>Bruno Puccioni Sohler</h3><p class="teaching-mentee-degree">M.Sc. &middot; 2026</p></div>
+          <p>Nonlinear simulations of magnetorheological droplets under radial magnetic fields, examining interfacial pattern formation and the effects of yield stress.</p>
+        </li>
+        <li>
+          <div><h3>Carlos Roberto Hollanda Lopes</h3><p class="teaching-mentee-degree">M.Sc. &middot; 2025</p></div>
+          <p>Coupled interfacial instabilities in three-fluid Hele&ndash;Shaw displacements, combining linear stability analysis with experiments to investigate control of viscous fingering.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="editorial-section" aria-labelledby="outreach-title">
+    <p class="eyebrow">Outreach</p>
+    <div>
+      <h2 id="outreach-title">Opening doors<br>to physics.</h2>
+      <p>At the Federal University of Pernambuco, Brazil, I also helped organize workshops and laboratory visits for public-school students from underserved communities, introducing them to physics and university research.</p>
+    </div>
+  </section>
+  <section class="editorial-section" aria-labelledby="teaching-interests-title">
+    <p class="eyebrow">Teaching interests</p>
+    <div>
+      <h2 id="teaching-interests-title">Connecting foundations<br>with computation.</h2>
+      <p>Alongside foundational physics and mathematics, my teaching interests include fluid mechanics, computational physics, numerical methods, and scientific computing. Building on my research, I am also interested in developing advanced courses on interfacial flows and soft matter.</p>
     </div>
   </section>
   <div class="simple-invitation"><p>For my full teaching record and academic CV, please get in touch.</p><a class="text-link" href="contact.html">Contact me <span aria-hidden="true">↗</span></a></div>
